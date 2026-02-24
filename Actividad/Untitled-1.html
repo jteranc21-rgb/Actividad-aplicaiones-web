@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Sabores del Mundo</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        /* Cabecera y navegación */
+        header {
+            background-color: #c0392b;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #f1c40f;
+        }
+
+        /* Sección de presentación */
+        .presentacion {
+            padding: 60px 20px;
+            background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+        }
+
+        .presentacion h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        .presentacion p {
+            font-size: 1.2em;
+            max-width: 700px;
+            margin: 0 auto;
+            text-shadow: 1px 1px 4px #000;
+        }
+
+        /* Sección de menú */
+        .menu {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            color: #c0392b;
+        }
+
+        .platos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .plato {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            width: 250px;
+            padding: 20px;
+            transition: transform 0.3s;
+        }
+
+        .plato:hover {
+            transform: scale(1.05);
+        }
+
+        .plato img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .plato h3 {
+            margin-bottom: 10px;
+            color: #c0392b;
+        }
+
+        .plato p {
+            font-size: 0.95em;
+            color: #555;
+        }
+
+        /* Sección de horarios */
+        .horarios {
+            padding: 60px 20px;
+            background-color: #f1c40f;
+            color: #333;
+            text-align: center;
+        }
+
+        .horarios h2 {
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        .horarios p {
+            font-size: 1.2em;
+        }
+
+        /* Sección de contacto */
+        .contacto {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contacto h2 {
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            color: #c0392b;
+        }
+
+        .contacto form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contacto input, .contacto textarea {
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contacto button {
+            padding: 10px;
+            background-color: #c0392b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .contacto button:hover {
+            background-color: #e74c3c;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+        }
+
+        @media(max-width:768px){
+            .platos {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Restaurante Sabores del Mundo</h1>
+        <nav>
+            <ul>
+                <li><a href="#presentacion">Inicio</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de Presentación -->
+    <section class="presentacion" id="presentacion">
+        <h1>Bienvenidos a Sabores del Mundo</h1>
+        <p>Disfruta de la mejor gastronomía internacional en un ambiente acogedor y familiar. ¡Ven y déjate sorprender por nuestros sabores!</p>
+    </section>
+
+    <!-- Sección de Menú -->
+    <section class="menu" id="menu">
+        <h2>Nuestro Menú</h2>
+        <div class="platos">
+            <div class="plato">
+                <img src="https://images.unsplash.com/photo-1604908177521-1c8d7d3a0f3a?auto=format&fit=crop&w=800&q=80" alt="Pizza">
+                <h3>Pizza Margherita</h3>
+                <p>Deliciosa pizza con salsa de tomate, mozzarella y albahaca fresca.</p>
+            </div>
+            <div class="plato">
+                <img src="https://images.unsplash.com/photo-1617196034280-40f598b6d646?auto=format&fit=crop&w=800&q=80" alt="Pasta">
+                <h3>Pasta Alfredo</h3>
+                <p>Pasta cremosa con salsa Alfredo, queso parmesano y pollo.</p>
+            </div>
+            <div class="plato">
+                <img src="https://images.unsplash.com/photo-1604908177515-8ed04a78c6d3?auto=format&fit=crop&w=800&q=80" alt="Ensalada">
+                <h3>Ensalada Mediterránea</h3>
+                <p>Fresca ensalada con tomate, pepino, aceitunas y queso feta.</p>
+            </div>
+            <div class="plato">
+                <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80" alt="Sushi">
+                <h3>Sushi Variado</h3>
+                <p>Surtido de sushi fresco con salmón, atún y aguacate.</p>
+            </div>
+            <div class="plato">
+                <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Postre">
+                <h3>Brownie con Helado</h3>
+                <p>Brownie caliente acompañado de helado de vainilla y salsa de chocolate.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Horarios -->
+    <section class="horarios" id="horarios">
+        <h2>Horarios de Atención</h2>
+        <p>Lunes a Viernes: 12:00 PM - 10:00 PM</p>
+        <p>Sábados y Domingos: 1:00 PM - 11:00 PM</p>
+    </section>
+
+    <!-- Sección de Contacto -->
+    <section class="contacto" id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <input type="text" placeholder="Nombre" required>
+            <input type="email" placeholder="Correo electrónico" required>
+            <textarea placeholder="Mensaje" rows="5" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Restaurante Sabores del Mundo. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
